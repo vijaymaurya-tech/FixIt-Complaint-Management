@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixIt -ABC Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>FixIt</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="login.html">Logout</a>
+        </div>
+    </nav>
+
+    <section class="student-welcome">
+        <h1>Welcome to ABC College!</h1>
+        <p>Your campus. Your voice. Let's make it better.</p>
+    </section>
+
+    <section class="student-dashboard">
+
+        <h2>Student Dashboard</h2>
+
+        <div class="student-cards">
+            <div class="student-card">
+                <h3>Report a Problem</h3>
+                <p>Report any issue in your college.</p>
+                <a href="#report">Report Now →</a>
+            </div>
+
+            <div class="student-card">
+                <h3>My Complaints</h3>
+                <p>View your reported complaints.</p>
+                <a href="#my-complaints">View Complaints →</a>
+            </div>
+
+            <div class="student-card">
+                <h3>Track Status</h3>
+                <p>Check complaint progress.</p>
+                <a href="#my-complaints">Track Now →</a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="student-report" id="report">
+        <h2>Report a Problem</h2>
+
+        <form>
+            <label>Complaint Title</label>
+            <input type="text" placeholder="Enter problem title">
+
+            <label>Area</label>
+            <select>
+                <option>Select Area</option>
+                <option>Classroom</option>
+                <option>Library</option>
+                <option>Hostel</option>
+                <option>Campus</option>
+                <option>Washroom</option>
+            </select>
+
+            <label>Description</label>
+            <textarea rows="4" placeholder="Describe your problem"></textarea>
+
+            <button type="button">Submit Complaint</button>
+        </form>
+        <p class="demo-note">Frontend demonstration only.</p>
+    </section>
+
+    <section class="my-complaints" id="my-complaints">
+        <h2>My Complaints</h2>
+
+        <div class="student-complaint">
+            <h3>Water Leakage in Hostel</h3>
+            <p>Complaint ID: FIX101</p>
+            <span class="status pending">Pending</span>
+        </div>
+
+        <div class="student-complaint">
+            <h3>Classroom Cleaning</h3>
+            <p>Complaint ID: FIX103</p>
+            <span class="status resolved">Resolved</span>
+        </div>
+    </section>
+
+</body>
+
+</html>
